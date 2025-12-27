@@ -1,0 +1,52 @@
+{
+  "name": "urbaniq",
+  "version": "1.0.0",
+  "description": "AI-powered cultural guide for Delhi and Tamil Nadu with real-time data and intelligent recommendations",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "lint": "cd backend && npm run lint && cd ../frontend && npm run lint",
+    "clean": "rm -rf node_modules backend/node_modules frontend/node_modules",
+    "setup": "npm run install-all && cp backend/.env.example backend/.env"
+  },
+  "keywords": [
+    "cultural-guide", 
+    "ai", 
+    "travel", 
+    "delhi", 
+    "tamil-nadu", 
+    "gemini-ai", 
+    "real-time", 
+    "maps", 
+    "food-guide", 
+    "slang-translator",
+    "commute-helper",
+    "tourist-guide"
+  ],
+  "author": {
+    "name": "Priyanshu Goyal",
+    "email": "priyanshugoyal2301@gmail.com",
+    "url": "https://github.com/Priyanshugoyal2301"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Priyanshugoyal2301/UrbanIQ.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Priyanshugoyal2301/UrbanIQ/issues"
+  },
+  "homepage": "https://github.com/Priyanshugoyal2301/UrbanIQ#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
